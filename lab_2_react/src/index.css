@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-brand-50: #eff6ff;
+  --color-brand-500: #2f80c3;
+  --color-brand-600: #256aa3;
+  --color-brand-700: #1e3a5f;
+  --font-display: "Georgia", "Times New Roman", serif;
+}
