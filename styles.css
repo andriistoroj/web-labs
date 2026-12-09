@@ -38,9 +38,10 @@ body {
 header {
   margin: 0 0 var(--gap) 0;
   padding: 32px;
-  border: 2px solid var(--color-primary);
+  border: 2px solid #0f766e;
   border-radius: 12px;
-  background-color: var(--color-primary);
+  /* ЛР5: оновлений вигляд шапки (бірюзово-синій градієнт) */
+  background: linear-gradient(135deg, #0f766e 0%, #1e3a5f 100%);
   color: #ffffff;
 }
 
@@ -60,6 +61,16 @@ footer {
   padding: 16px;
   text-align: center;
   color: var(--color-muted);
+}
+
+.updated {
+  display: inline-block;
+  margin: 0 0 8px 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: #ccfbf1;
+  color: #0f766e;
+  font-weight: 600;
 }
 
 
